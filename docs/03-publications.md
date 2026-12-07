@@ -17,7 +17,7 @@ keywords:
 - Olivier Alibart, Marc Kaplan, Pascal Lafourcade, Anne Marin, Charles Olivier-Anclin, Thomas Prévost
 - *CANS*
 - 10.1007/978-981-92-7776-6_7
-- https://eprint.iacr.org/2024/1915.pdf
+- https://hal.science/view/index/docid/5895701
 - [Slides](/files/presentations/pres_cans_2026.pdf)
 
 #### A Case for Unifying Trusted Execution Environments
